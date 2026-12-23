@@ -147,7 +147,7 @@ const ChatList: React.FC<ChatListProps> = ({ className = "", style }) => {
                       : "bg-green-500 dark:bg-green-600"
                   }`}
                 >
-                  {chat.type === "private" ? (
+                  {!chat.isGroup ? (
                     <MessageCircle size={20} />
                   ) : (
                     <Users size={20} />
