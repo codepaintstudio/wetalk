@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "motion/react";
-import { LogOut, Github, Globe, Twitter } from "lucide-react";
+import { LogOut, Github } from "lucide-react";
 import { useUserStore } from "../../../store/index";
 import BaseSettingLayout from "./BaseSettingLayout";
 

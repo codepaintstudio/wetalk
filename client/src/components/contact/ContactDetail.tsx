@@ -4,7 +4,6 @@ import { useParams, useNavigate } from "react-router";
 import {
   MessageSquare,
   Phone,
-  Video,
   Mail,
   MapPin,
   Briefcase,

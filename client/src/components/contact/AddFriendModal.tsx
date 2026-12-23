@@ -65,15 +65,13 @@ const AddFriendModal: React.FC<AddFriendModalProps> = ({
 
     try {
       const requestData: CreateFriendRequestDto = {
+        receiverUsername: selectedUser ? selectedUser.user_name : formData.receiverUsername.trim(),
         message: formData.message?.trim() || undefined
       };
 
       // 优先使用用户ID，如果有选中的用户
       if (selectedUser) {
         requestData.receiverId = selectedUser._id;
-        requestData.receiverUsername = selectedUser.user_name;
-      } else {
-        requestData.receiverUsername = formData.receiverUsername.trim();
       }
 
       await friendApi.createFriendRequest(requestData);
